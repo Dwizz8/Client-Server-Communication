@@ -1,0 +1,10 @@
+start mono TupleSpaceClient.exe localhost 50001 concurrent_client_requests/client_1_request.txt
+start mono TupleSpaceClient.exe localhost 50001 concurrent_client_requests/client_2_request.txt
+start mono TupleSpaceClient.exe localhost 50001 concurrent_client_requests/client_3_request.txt
+start mono TupleSpaceClient.exe localhost 50001 concurrent_client_requests/client_4_request.txt
+start mono TupleSpaceClient.exe localhost 50001 concurrent_client_requests/client_5_request.txt
+start mono TupleSpaceClient.exe localhost 50001 concurrent_client_requests/client_6_request.txt
+start mono TupleSpaceClient.exe localhost 50001 concurrent_client_requests/client_7_request.txt
+start mono TupleSpaceClient.exe localhost 50001 concurrent_client_requests/client_8_request.txt
+start mono TupleSpaceClient.exe localhost 50001 concurrent_client_requests/client_9_request.txt
+start mono TupleSpaceClient.exe localhost 50001 concurrent_client_requests/client_10_request.txt
